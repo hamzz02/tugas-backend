@@ -1,0 +1,21 @@
+CREATE TABLE `alat_musik` (
+  `id` INT(11) NOT NULL AUTO_INCREMENT,
+  `nama_alat` VARCHAR(255) NOT NULL,
+  `merk` VARCHAR(255) DEFAULT NULL,
+  `kategori` VARCHAR(100) DEFAULT NULL,
+  `sub_kategori` VARCHAR(100) DEFAULT NULL,
+  `kondisi` VARCHAR(50) DEFAULT NULL,
+  `harga_per_hari` DECIMAL(10,2) DEFAULT 0.00,
+  `harga_per_minggu` DECIMAL(10,2) DEFAULT 0.00,
+  `harga_per_bulan` DECIMAL(10,2) DEFAULT 0.00,
+  `deposit` DECIMAL(10,2) DEFAULT 0.00,
+  `kelengkapan` TEXT DEFAULT NULL,
+  `spesifikasi` TEXT DEFAULT NULL,
+  `deskripsi` TEXT DEFAULT NULL,
+  `ketersediaan` VARCHAR(50) DEFAULT NULL,
+  `lokasi` VARCHAR(255) DEFAULT NULL,
+  `minimal_sewa` VARCHAR(50) DEFAULT NULL,
+  `syarat_khusus` TEXT DEFAULT NULL,
+  `tanggal_input` TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  PRIMARY KEY (`id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
